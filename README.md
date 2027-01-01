@@ -31,7 +31,6 @@
 --> WELCOME IN MY PROFILE 
                          <img src="https://i.pinimg.com/736x/05/d5/13/05d513885754d3eaf9045a4a841fd584.jpg" width="50"/>
 
-<img src="https://i.pinimg.com/736x/83/3d/0f/833d0fe5fcc11f1801f42b2b7bfb300d.jpg" width="900"/>
-<img src="https://i.pinimg.com/originals/c1/db/d2/c1dbd2cacdada42c3f22c7cabcc3a285.gif" width="50"/>
-<img src="https://i.pinimg.com/originals/ca/b2/46/cab2463eccff08174ce7fe410b71da26.gif" width="50"/>
-<img src="https://i.pinimg.com/originals/02/98/60/0298603f9a41e69153b99ffd5f894194.gif" width="50"/>
+<img src="https://i.pinimg.com/originals/c1/db/d2/c1dbd2cacdada42c3f22c7cabcc3a285.gif" width="600"/>
+<img src="https://i.pinimg.com/originals/ca/b2/46/cab2463eccff08174ce7fe410b71da26.gif" width="600"/>
+<img src="https://i.pinimg.com/originals/02/98/60/0298603f9a41e69153b99ffd5f894194.gif" width="600"/>
